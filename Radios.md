@@ -32,8 +32,8 @@ The following are the available radios in the pack:
 | UK/PRC-351     | 3500m       | LR      |
 | UK/PRC-320     | 10000m       | LR      |
 | UK/PRC-319     | 20000m       | LR      |
-| AN/PRC-152     | 20000m       | LR      |
-| AN/PRC-163*     | 20000m       | LR      |
+| AN/PRC-152     | 5000m       | LR      |
+| AN/PRC-163*     | 5000m       | LR      |
 | 'Kombat Radio'     | 10000m       | LR      |
 | H4885 PRR     | 500m       | SR      |
 
