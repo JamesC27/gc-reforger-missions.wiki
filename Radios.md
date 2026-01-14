@@ -1,6 +1,6 @@
 ### We have made radios more realistic at GC for Arma Reforger.   
 
-Radios no longer have two channels* where one is automatically assigned to the group net.   
+Radios no longer have two channels*, where one is automatically assigned to the group net.   
 There are now specific 'short range' radios where the frequency is auto-tuned to the squad frequency.   
 This is now a tick box within `SCR_RadioComponent` in the radio prefab.   
 
