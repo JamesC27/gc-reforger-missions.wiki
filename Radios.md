@@ -45,31 +45,32 @@ The following are the available radios in the pack:
 | R-187P1     | 4000m       | LR      |
 | R-168     | 10000m       | LR      |
 
-### FIA
+### FIA Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | R-148   | 500m     | LR    |
 | R-107M     | 4500m       | LR      |
 | Rf-10     | 1000m       | LR      |
 
-### CDF
+### CDF Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | R-148   | 500m     | LR    |
 | 'Kombat Radio'     | 10000m       | LR      |
 
-### Separatist
+### Separatist Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | R-148   | 500m     | LR    |
 | R-107M     | 4500m       | LR      |
 | R-187P1     | 4000m       | LR      |
 
-### Takistan
+### Takistan Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | R-148   | 500m     | LR    |
 | AN/PRC-68   | 500m     | LR    |
 | AN/PRC-77     | 3500m       | LR      |
 
-### IRA, Argentina & Insurgent factions also get a R-148, R-107M and R-187P1, respectively.
+### Others Radios
+IRA, Argentina & Insurgent factions also get a R-148, R-107M and R-187P1, respectively.
