@@ -14,7 +14,7 @@ Radios have been put into folders by faction encryption so they should be easier
 ***
 
 The following are the available radios in the pack:
-### American radios:
+### American radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | AN/PRC-68   | 500m     | LR    |
@@ -24,7 +24,7 @@ The following are the available radios in the pack:
 | AN/PRC-163*     | 5000m       | LR      |
 | AN/PRC-343 PRR    | 500m       | SR      |
 
-### British Radios:
+### British Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | UK/PRC-349   | 800m     | LR    |
@@ -37,7 +37,7 @@ The following are the available radios in the pack:
 | 'Kombat Radio'     | 10000m       | LR      |
 | H4885 PRR     | 500m       | SR      |
 
-### Russian Radios:
+### Russian Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | R-148   | 500m     | LR    |
