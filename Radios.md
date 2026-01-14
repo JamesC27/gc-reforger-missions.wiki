@@ -11,9 +11,10 @@ Currently the ony 'short range' (SR) radio is the AN/PRC-343 (called H4855 in Br
 
 All radios available for use in missions are now in one place, in the `GC-Units > Prefabs > Items > Equipment > Radios` folder.   
 Radios have been put into folders by faction encryption so they should be easier to find.   
+***
 
-
-### American radios in the pack are:
+The following are the available radios in the pack:
+### American radios:
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
 | AN/PRC-68   | 500m     | LR    |
